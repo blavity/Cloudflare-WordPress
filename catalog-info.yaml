@@ -1,0 +1,11 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: Cloudflare-WordPress
+  description: "A Cloudflare plugin for WordPress"
+  annotations:
+    github.com/project-slug: blavity/Cloudflare-WordPress
+spec:
+  type: library
+  lifecycle: production
+  owner: engineering
